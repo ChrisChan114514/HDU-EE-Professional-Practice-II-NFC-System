@@ -1,0 +1,19 @@
+# ===== .NET 构建中间文件 =====
+bin/
+obj/
+
+# ===== 用户/IDE 配置 =====
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+
+# ===== 发布输出 (大型 EXE/DLL) =====
+**/publish/
+
+# ===== 杂项 =====
+*.cache
+*.tmp
+Thumbs.db

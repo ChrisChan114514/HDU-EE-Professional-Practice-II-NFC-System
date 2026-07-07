@@ -1,0 +1,18 @@
+{
+  "name": "nfc-attendance-mqtt-demo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MQTT broker, backend API, and web console for the NFC attendance demo.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "aedes": "^0.51.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "socket.io": "^4.8.1"
+  }
+}

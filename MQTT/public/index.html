@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NFC Attendance MQTT Console</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>NFC Attendance MQTT Console</h1>
+        <p id="subtitle">Broker 2095 · Web 2096</p>
+      </div>
+      <div class="status-pill" id="socketStatus">Connecting</div>
+    </header>
+
+    <main class="layout">
+      <section class="panel metrics">
+        <div>
+          <span class="label">Devices</span>
+          <strong id="deviceCount">0</strong>
+        </div>
+        <div>
+          <span class="label">MQTT Events</span>
+          <strong id="eventCount">0</strong>
+        </div>
+        <div>
+          <span class="label">Attendance</span>
+          <strong id="attendanceCount">0</strong>
+        </div>
+        <div>
+          <span class="label">Clients</span>
+          <strong id="clientCount">0</strong>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="section-head">
+          <h2>Devices</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Device</th>
+                <th>Last Seen</th>
+                <th>Last Type</th>
+                <th>RSSI</th>
+                <th>Heartbeat</th>
+                <th>Attendance</th>
+              </tr>
+            </thead>
+            <tbody id="devicesBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="section-head">
+          <h2>Attendance Records</h2>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Received</th>
+                <th>Device</th>
+                <th>Card ID</th>
+                <th>UID</th>
+                <th>Name</th>
+                <th>Mode</th>
+                <th>Event Time</th>
+              </tr>
+            </thead>
+            <tbody id="attendanceBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="section-head">
+          <h2>MQTT Events</h2>
+        </div>
+        <div id="eventsList" class="events-list"></div>
+      </section>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>

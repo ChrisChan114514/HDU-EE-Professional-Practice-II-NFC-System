@@ -1,0 +1,101 @@
+# Local workspace and editor state
+.agents/
+.codex/
+.vscode/
+.idea/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS noise
+Thumbs.db
+Desktop.ini
+.DS_Store
+$RECYCLE.BIN/
+*:Zone.Identifier
+*Zone.Identifier
+
+# Logs, temporary files, and local secrets
+*.log
+*.tmp
+*.bak
+*.cache
+*.swp
+*.swo
+*~
+.env
+.env.*
+!.env.example
+
+# Node / MQTT platform
+**/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/
+/MQTT/data/
+/MQTT/logs/
+
+# .NET / Visual Studio builds
+**/bin/
+**/obj/
+**/publish/
+
+# PlatformIO / ESP8266 builds
+**/.pio/
+**/.pioenvs/
+**/.piolibdeps/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+
+# STM32CubeMX / Keil MDK generated files
+.mxproject
+**/MDK-ARM/.pack/
+**/MDK-ARM/build.log
+**/MDK-ARM/*.lst
+**/MDK-ARM/EventRecorderStub.scvd
+*.uvgui*
+**/MDK-ARM/*.uvguix.*
+**/MDK-ARM/DebugConfig/
+**/MDK-ARM/RTE/
+/STM32_CubeMX/MDK-ARM/EX12_RTOS_OLED/
+**/USER/DebugConfig/
+**/OBJ/
+
+# Generic object/dependency artifacts
+*.o
+*.d
+*.lst
+*.map
+*.lnp
+*.dep
+*.crf
+*.orig
+
+# Embedded linker outputs in known build folders
+**/MDK-ARM/**/*.elf
+**/MDK-ARM/**/*.axf
+**/MDK-ARM/**/*.hex
+**/MDK-ARM/**/*.bin
+**/MDK-ARM/**/*.map
+**/MDK-ARM/**/*.lnp
+**/MDK-ARM/**/*.dep
+**/MDK-ARM/**/*.htm
+**/OBJ/**/*.elf
+**/OBJ/**/*.axf
+**/OBJ/**/*.hex
+**/OBJ/**/*.bin
+**/OBJ/**/*.map
+**/OBJ/**/*.lnp
+**/OBJ/**/*.dep
+**/OBJ/**/*.htm
+
+# Debug probe files
+*.jlink
+JLinkLog.txt
+JLinkSettings.ini

@@ -1,0 +1,22 @@
+[
+  {
+    "employeeId": "23040447",
+    "name": "陈文轩",
+    "department": "卓越学院",
+    "cardType": 2,
+    "avatarPath": "C#\\Data\\pic\\Person23040447.png"
+  },
+  {
+    "employeeId": "23040326",
+    "name": "蒋方通",
+    "department": "卓越学院",
+    "cardType": 1,
+    "avatarPath": "C#\\Data\\pic\\Person23040326.jpg"
+  },
+  {
+    "employeeId": "23040325",
+    "name": "林昊",
+    "department": "卓越学院",
+    "cardType": 0
+  }
+]

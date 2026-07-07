@@ -1,0 +1,8 @@
+.pio/
+.vscode/
+*.log
+*.tmp
+pyserialTest/__pycache__/
+pyserialTest/*.pyc
+.DS_Store
+Thumbs.db
