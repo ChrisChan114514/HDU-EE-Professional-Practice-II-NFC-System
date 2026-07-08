@@ -28,7 +28,7 @@ $RECYCLE.BIN/
 .env
 .env.*
 !.env.example
-
+Codex_QA.md
 # Node / MQTT platform
 **/node_modules/
 npm-debug.log*
