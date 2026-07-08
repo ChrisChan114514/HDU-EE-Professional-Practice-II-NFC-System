@@ -42,7 +42,6 @@ coverage/
 # .NET / Visual Studio builds
 **/bin/
 **/obj/
-**/publish/
 
 # PlatformIO / ESP8266 builds
 **/.pio/
